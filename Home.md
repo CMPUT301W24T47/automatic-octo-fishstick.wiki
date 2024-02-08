@@ -6,10 +6,10 @@ CCID | Github Username
 -- | --
 kjsidhu | karan0sidhu
 punsulan | meekopun
-sean | githubname
-nana | githubname
-jay | iberojay
-abdi | githubname
+zorzut | SheabZ
+namoh | namoh11
+ibero | iberojay
+aamare | amare25
 
 
 
