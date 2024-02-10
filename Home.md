@@ -10,6 +10,7 @@ namoh | namoh11
 ibero | iberojay
 aamare | amare25
 
-
+# Project Part 2
+[CRC](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/CRC-cards)
 
 
