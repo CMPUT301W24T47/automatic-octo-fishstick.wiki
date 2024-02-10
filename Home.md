@@ -11,7 +11,8 @@ ibero | iberojay
 aamare | amare25
 
 # Project Part 2
-[CRC](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/CRC-cards)\n
+[CRC](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/CRC-cards)
+
 [UI MockUp](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/UI-Mockup)
 
 
