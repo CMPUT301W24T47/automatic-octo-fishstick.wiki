@@ -2,5 +2,5 @@
 ## [Figma](https://www.figma.com/)
 - [Kit](https://www.figma.com/community/file/1250314851002125826/event-booking-app-eventhub-community)
 ## LucidChart
-- https://lucid.app/lucidchart/cf58a28c-0a12-4fd0-9f5c-dd995ea8cf5c/edit?invitationId=inv_ab166313-595e-477d-bbda-0ec015a1f300&page=0_0#
+- [CRC maker](https://lucid.app/lucidchart/cf58a28c-0a12-4fd0-9f5c-dd995ea8cf5c/edit?invitationId=inv_ab166313-595e-477d-bbda-0ec015a1f300&page=0_0#)
 # Work Distributions 
