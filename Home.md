@@ -17,7 +17,7 @@ aamare | amare25
 
 [StoryBoard](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/StoryBoard)
 
-[Tools Work‐Distribution](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/Tools--Work%E2%80%90Distribution)
+[Tools & Work‐Distribution](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/Tools--&-Work%E2%80%90Distribution)
 
 [Backlog](https://github.com/orgs/CMPUT301W24T47/projects/2)
 
