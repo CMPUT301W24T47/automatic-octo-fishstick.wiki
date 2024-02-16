@@ -15,4 +15,6 @@ aamare | amare25
 
 [UI MockUp](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/UI-Mockup)
 
+[StoryBoard](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/StoryBoard)
+
 
