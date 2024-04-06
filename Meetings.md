@@ -8,3 +8,23 @@ Discussed:
 - Karan, Miko worked on user interface mockupds and storyboard sequences
 - Made through Figma
 - Jay, Abdi, and Nana worked on the CRC cards
+#Febuary 19
+Duration: 1:00pm - 1:30 pm
+Attendance: Karan, Sean, Abdi
+Discussed:
+- How Part2 Was Finalized and wrapped up
+ 
+#February 29:
+Duration: 12:00 - 12:45
+Attendance: Karan, Jay, Sean, Miko, Nana, Abdi 
+Discussed: 
+-What each member worked on the previous week
+Plan for project part 3 (get half of the user stories finished)
+Members were assigned specific user stories to complete
+-Sean and Nana are to work on:
+--QR scanner
+--Open camera on device
+-Karan and Miko worked on:
+--Events
+-Abdi and Jay worked on:
+--User profile customization
