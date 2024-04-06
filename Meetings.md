@@ -1,5 +1,5 @@
 # Febuary 15
-Duration:12:30 - 1:05
+Duration:12:30 - 1:05 \
 Discussed:
 - What all members worked on for project part 2
 - What needs to be completed for tomorrow due date
