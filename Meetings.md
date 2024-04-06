@@ -14,17 +14,17 @@ Attendance: Karan, Sean, Abdi
 Discussed:
 - How Part2 Was Finalized and wrapped up
  
-#February 29:
+# February 29:
 Duration: 12:00 - 12:45
 Attendance: Karan, Jay, Sean, Miko, Nana, Abdi 
 Discussed: 
--What each member worked on the previous week
+- What each member worked on the previous week
 Plan for project part 3 (get half of the user stories finished)
 Members were assigned specific user stories to complete
--Sean and Nana are to work on:
---QR scanner
---Open camera on device
--Karan and Miko worked on:
---Events
--Abdi and Jay worked on:
---User profile customization
+- Sean and Nana are to work on:
+-- QR scanner
+-- Open camera on device
+- Karan and Miko worked on:
+-- Events
+- Abdi and Jay worked on:
+-- User profile customization
