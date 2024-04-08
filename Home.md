@@ -1,4 +1,4 @@
-# Welcome to the automatic-octo-fishstick wiki!
+# Welcome to the charlie-kim-fan-club wiki!
 # Members:
 
 CCID | Github Username
