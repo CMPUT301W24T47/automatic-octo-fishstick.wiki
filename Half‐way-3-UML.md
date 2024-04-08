@@ -1,1 +1,2 @@
 ![UML_part3 drawio (2)](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/assets/136206108/589a2142-9757-4419-b291-5f807ae553b8)
+[UML LINK](https://drive.google.com/file/d/18BJjI-49M3gPa-LXUe9vjRx284kkoyVs/view?usp=sharing)
