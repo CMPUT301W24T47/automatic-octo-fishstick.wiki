@@ -25,3 +25,4 @@ aamare | amare25
 [UML](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/Project-Part-3-UML)
 
 # Project Part 4
+[Final UML](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/Final-UML)
