@@ -28,3 +28,20 @@ Members were assigned specific user stories to complete
 -- Events
 - Abdi and Jay worked on:
 -- User profile customization
+
+# March 3:
+Duration: 12:00 - 12:45
+Attendance: Karan, Jay, Sean, Miko, Nana, Abdi 
+Discussed: 
+- What each member worked on the previous week
+Plan for project part 3 (get half of the user stories finished)
+Members were assigned specific user stories to complete
+- Nana worked on:
+-- testing
+- Sean to work on:
+-- Documentation
+-- Open camera on device
+- Karan & Abdi worked on:
+-- App completion
+- Miko & Jay worked on:
+-- Documentation & UML
