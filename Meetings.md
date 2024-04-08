@@ -29,13 +29,11 @@ Members were assigned specific user stories to complete
 - Abdi and Jay worked on:
 -- User profile customization
 
-# March 3:
+# March 7:
 Duration: 12:00 - 12:45
 Attendance: Karan, Jay, Sean, Miko, Nana, Abdi 
 Discussed: 
-- What each member worked on the previous week
-Plan for project part 3 (get half of the user stories finished)
-Members were assigned specific user stories to complete
+- Completion of Project Part 3 Halfway 
 - Nana worked on:
 -- testing
 - Sean to work on:
@@ -45,3 +43,53 @@ Members were assigned specific user stories to complete
 -- App completion
 - Miko & Jay worked on:
 -- Documentation & UML
+
+# March 21:
+Duration: 12:00 - 12:45
+Attendance: Karan, Jay, Sean, Miko, Nana, Abdi 
+Discussed: 
+- Responsibility's & Roles for Part 4
+- Nana worked on:
+-- testing
+- Sean to work on:
+-- Maps
+- Karan worked on:
+-- Attendee List & Notification
+- Abdi & Jay worked on:
+-- Admin suite
+
+# March 21:
+Duration: 12:00 - 12:45
+Attendance: Karan, Jay, Sean, Miko, Nana, Abdi 
+Discussed: 
+- What each member worked on the previous week
+Plan for project part 4 (get all of the user stories finished)
+Members were assigned specific user stories to complete
+- Nana worked on:
+-- testing
+- Sean to work on:
+-- Maps
+- Karan worked on:
+-- Attendee List & Notification 
+- Abdi & Jay worked on:
+-- Admin suite
+- Miko Worked on:
+-- all xmls for the app
+
+# April 4:
+Duration: 12:00 - 12:45
+Attendance: Karan, Jay, Sean, Miko, Nana, Abdi 
+Discussed: 
+- How Demo of app would go in class and Had Charlie look at the app
+- Nana worked on:
+-- testing
+- Sean to work on:
+-- Documentation
+- Karan worked on:
+-- code Complete
+- Jay worked on:
+-- Documentation 
+- Miko Worked on:
+-- UML 
+- Abdi: 
+-- Storyboard & Mockup updates
