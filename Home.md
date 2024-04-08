@@ -26,4 +26,5 @@ aamare | amare25
 
 # Project Part 4
 [Final UML](https://github.com/CMPUT301W24T47/automatic-octo-fishstick/wiki/Final-UML)
+
 [UI Mockup]
